@@ -615,3 +615,5 @@ No analytic solution, but transient resonant stability (e.g., 2:3 orbital chains
 
 This framework does not "solve" the three-body problem but provides a structured pathway to navigate its complexity and extract actionable insights.
 
+
+<!-- Auto-update: 2025-10-10T16:31:49.223825 -->
